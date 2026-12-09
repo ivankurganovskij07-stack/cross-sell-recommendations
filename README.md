@@ -1,1 +1,11 @@
-# cross-sell-recommendations
+# Cross-sell Recommendations («С этим товаром покупают»)
+
+Сервис рекомендаций сопутствующих товаров для интернет-магазина.
+
+## Release Notes
+
+### v0.1.0 (MVP)
+- Базовый алгоритм совместных покупок (co-occurrence матрица).
+- Вывод блока рекомендаций в карточке товара (до 4 позиций).
+- Эндпоинт `GET /api/v1/recommendations/cross-sell`.
+- Базовый fallback на хиты категории.
